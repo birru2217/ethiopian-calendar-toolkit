@@ -1,0 +1,25 @@
+{
+  "name": "ethiopian-calendar-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Gregorian <-> Ethiopian Calendar converter & Africa/Addis_Ababa 12-hour time toolkit in PHP & JavaScript (EN/OM/AM).",
+  "type": "module",
+  "main": "./js/ethiopian-calendar.js",
+  "exports": {
+    ".": "./js/ethiopian-calendar.js"
+  },
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "ethiopian-calendar",
+    "ethiopia",
+    "afaan-oromoo",
+    "amharic",
+    "gregorian-converter",
+    "geez-calendar",
+    "php",
+    "javascript"
+  ],
+  "author": "Biruk Tadesse Eticha <https://github.com/birru2217>",
+  "license": "MIT"
+}
